@@ -210,7 +210,7 @@ rebuild_firmware() {
     git clone https://git.openwrt.org/openwrt/openwrt.git openwrt
     git clone https://git.openwrt.org/openwrt/openwrt.git openwrt2
     cd openwrt
-    git checkout v25.12.6
+    git checkout v25.12.7
     cd ..
     rm openwrt/toolchain/gcc/patches-14.x/*
     cp -r openwrt2/toolchain/gcc/patches-14.x/* openwrt/toolchain/gcc/patches-14.x/
